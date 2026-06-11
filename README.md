@@ -10,7 +10,7 @@ among clients.
 Install [Unity Hub](https://unity.com/download).
 
 This project was developed with
-**[Unity 2022.3.15f1](unityhub://2022.3.15f1)**,
+**[Unity 6000.0.66f2](unityhub://6000.0.66f2)**,
 which is MRUK's minimum-supported engine version at the time of publishing.
 - It is recommended to **use this version** when exploring this sample.
 
@@ -32,7 +32,7 @@ or if you prefer, clone by pasting the repo URL into the Git GUI of your choice.
 
 2. Do once: In the Project window, use the "Add ▼" dropdown > "Add project from disk" and locate your clone of this sample.
 
-3. If this is your first time loading the project, make sure to open the "Editor Version" options for it and change the platform from "Current Platform" to "Android". Click "Open with 2022.3.15f1"; this first import will take a few minutes.
+3. If this is your first time loading the project, make sure to open the "Editor Version" options for it and change the platform from "Current Platform" to "Android". Click "Open with 6000.0.66f2"; this first import will take a few minutes.
    ![ProjectConfig_ImportForAndroid.jpg](./Docs/Images/ProjectConfig_ImportForAndroid.jpg)
 
 4. Once the project is open, you will find the sample's relevant scenes under
