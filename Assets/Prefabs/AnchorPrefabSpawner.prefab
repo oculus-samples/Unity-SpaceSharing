@@ -49,7 +49,7 @@ MonoBehaviour:
   PrefabsToSpawn:
   - Labels: 8293
     Prefabs:
-    - {fileID: 609593515707577405, guid: b68fb76c9e51ebe4ea520a4b05389604, type: 3}
+    - {fileID: 609593515707577405, guid: 6b0d378883264a84b9766b30193e16d8, type: 3}
     PrefabSelection: 0
     MatchAspectRatio: 0
     CalculateFacingDirection: 0
@@ -58,7 +58,7 @@ MonoBehaviour:
     IgnorePrefabSize: 0
   - Labels: 8088
     Prefabs:
-    - {fileID: 5068584792260383046, guid: 8ed49c689672d2c499bdc54d3c234b0c, type: 3}
+    - {fileID: 5068584792260383046, guid: 4a43f9b6c633b0746a23ad14c85c3fb9, type: 3}
     PrefabSelection: 0
     MatchAspectRatio: 0
     CalculateFacingDirection: 0
