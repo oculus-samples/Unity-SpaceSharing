@@ -237,7 +237,31 @@ public class LocalSpaceSharingUI : BaseUI
 
         MRSceneManager.SetSharedSceneUuids(roomIds, groupId);
 
-        MRSceneManager.SetHostAlignment(floorPose.HasValue ? (roomIds[0], floorPose.Value) : null);
+        // Guard against aligning shared content to an invalid (origin/identity) floor pose, which
+        // lands the room at world origin. Skip alignment (MRUK falls back to anchor-
+        // relative placement) and log the bad pose instead of silently pinning content to (0,0,0).
+        if (floorPose.HasValue)
+        {
+            var p = floorPose.Value;
+            bool invalid = p.position == Vector3.zero && p.rotation == Quaternion.identity;
+            Sampleton.Log(
+                $"{nameof(OnPhotonRoomUpdated)}: floorPose pos={p.position:F3} " +
+                $"rot={p.rotation.eulerAngles:F1} valid={!invalid}"
+            );
+            if (invalid)
+            {
+                Sampleton.Warn("Received identity/zero floor pose; skipping host alignment to avoid origin-lock.");
+                MRSceneManager.SetHostAlignment(null);
+            }
+            else
+            {
+                MRSceneManager.SetHostAlignment((roomIds[0], p));
+            }
+        }
+        else
+        {
+            MRSceneManager.SetHostAlignment(null);
+        }
 
         if (!tryAutoLoadRooms)
             return;

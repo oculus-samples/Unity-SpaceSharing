@@ -244,3 +244,9 @@ The button "MRUK Space Sharing w/ Photon (PUN)" launches [Scenes/LocalSpaceShari
 The [MIT License](./LICENSE) applies to this repository and sample project, unless otherwise stated (such as under the [Assets/ThirdParty/](./Assets/ThirdParty) subdirectory).
 
 This project was built using the [Unity engine](https://unity.com/download).
+
+## AI coding agents
+
+This repo is wired up for AI coding agents — `AGENTS.md`, `.vscode/extensions.json`, `.mcp.json`, `.cursor/rules/`, and a few client-specific dotfiles surface the **Meta Horizon** VS Code/Cursor extension, the `hzdb` MCP server, and the Meta Quest skill set automatically.
+
+Full toolchain (including Unity skills and per-client install instructions): <https://github.com/meta-quest/agentic-tools>
